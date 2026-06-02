@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional QR Generator</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+  <div class="header">
+    <h1>QR Code Generator</h1>
+    <button id="themeBtn">🌙</button>
+  </div>
+
+  <div class="controls">
+
+    <select id="qrType">
+      <option value="url">URL</option>
+      <option value="text">Text</option>
+      <option value="email">Email</option>
+      <option value="phone">Phone</option>
+      <option value="wifi">WiFi</option>
+    </select>
+
+    <input
+      type="text"
+      id="inputData"
+      placeholder="Enter URL or text"
+    >
+
+    <select id="size">
+      <option value="200">200 x 200</option>
+      <option value="300" selected>300 x 300</option>
+      <option value="400">400 x 400</option>
+    </select>
+
+    <div class="colors">
+      <label>Foreground</label>
+      <input type="color" id="fgColor" value="#000000">
+
+      <label>Background</label>
+      <input type="color" id="bgColor" value="#ffffff">
+    </div>
+
+    <button id="generateBtn">Generate QR</button>
+
+    <button id="downloadBtn">Download PNG</button>
+
+  </div>
+
+  <div id="qrcode"></div>
+
+  <div class="history">
+    <h3>Recent History</h3>
+    <ul id="historyList"></ul>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
